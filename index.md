@@ -18,6 +18,24 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-08-04
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 299 | 2026-08-04 | [Building an Accessible Modal Dialog on the Native <dialog>](digests/2026-08-04-accessible-modal-dialog-on-native-dialog.md) | engineering, design | ★★★★☆ | Step-by-step accessible modal on native <dialog>: labelling, focus, closing, animation. |
+| 298 | 2026-08-04 | [Tips on Designing Inclusively for Speech Impediments](digests/2026-08-04-designing-inclusively-for-speech-impediments.md) | design | ★★☆☆☆ | Offer non-voice alternatives and tolerant voice UIs for people with speech impediments. |
+| 297 | 2026-08-04 | [Designing for People with Anxiety](digests/2026-08-04-designing-for-people-with-anxiety.md) | design | ★★★☆☆ | Reduce time pressure, dark patterns and uncertainty to design for anxious users. |
+| 296 | 2026-08-04 | [Animation That Fails Safely: Defensive Design for Motion-Sensitive Users](digests/2026-08-04-animation-that-fails-safely.md) | design, engineering | ★★★☆☆ | Guardrails for motion: time limits, circuit breakers, safe fallbacks and coordination. |
+| 295 | 2026-08-04 | [Are AI Labs Pelicanmaxxing?](digests/2026-08-04-are-ai-labs-pelicanmaxxing.md) | ai, research | ★★★☆☆ | 1,000+ SVGs across 7 models show little evidence labs overfit the pelican-on-a-bicycle test. |
+
+### 2026-08-03
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 294 | 2026-08-03 | [No New Name Has Replaced "UX"](digests/2026-08-03-no-new-name-has-replaced-ux.md) | design, research | ★★☆☆☆ | Survey of 604 pros: 'UX' is still the field's name; alternatives are fragmented. |
+| 293 | 2026-08-03 | [Developers Are Attached to Tools Because Tools Encode Trust](digests/2026-08-03-developers-attached-to-tools-because-tools-encode-trust.md) | ai, devex, engineering | ★★★☆☆ | Developers trust predictable tools; agents need processes and guardrails to earn the same. |
+| 292 | 2026-08-03 | [Is AI Reasoning Right for the Wrong Reasons?](digests/2026-08-03-is-ai-reasoning-right-for-the-wrong-reasons.md) | ai, research | ★★★★☆ | Reasoning traces may not reflect how models reach answers — verify outputs, not narratives. |
+
 ### 2026-07-29
 
 | # | Date | Title | Tags | Rating | Summary |
