@@ -161,6 +161,24 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 39 | 2026-06-19 | [Design from the Inside](digests/2026-06-19-design-from-the-inside.md) | design, product, engineering | ★★★★☆ | Working directly in the codebase instead of design tools collapses the gap between decision and shipped result — push changes for review rather than seeking approval for mock-ups. |
 | 38 | 2026-06-19 | [Agent-Native Product Management](digests/2026-06-19-agent-native-product-management.md) | ai, product, engineering | ★★★★☆ | AI agents handle ticket writing, SQL queries, and metric reports — the PM's job shifts from writing documents to having structured conversations with agents that produce sharper output. |
 
+### 2026-06-16
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 187 | 2026-06-16 | [The Layers of AI Experience](digests/2026-06-16-the-layers-of-ai-experience.md) | ai, design, product, must-read | ★★★★★ | ⭐ AI products are shaped by six layers — UI, context, harness, model, governance and emergence — so design must reach into what the model knows and can do, not just the interface. |
+| 186 | 2026-06-16 | [Designing Nested Tables](digests/2026-06-16-designing-nested-tables.md) | design | ★★★☆☆ | Nest rows only when users need parent and child data together for a task, keep it to one or two levels, and make state and hierarchy obvious. |
+| 185 | 2026-06-16 | [Removing Nested Modals From Digital Products](digests/2026-06-16-removing-nested-modals-from-digital-products.md) | design | ★★★☆☆ | Stacked modals remove the one-click exit, confuse back-button behaviour and waste space; solve the root problem with a single-layer pattern instead. |
+| 184 | 2026-06-16 | [How Japan's Railways Stayed One While Splitting Apart](digests/2026-06-16-how-japans-railways-stayed-one-while-splitting-apart.md) | design, business | ★★☆☆☆ | The seven JR companies share one welded "JR" mark with a regional colour each — identity built on values and behaviour, not just a logo. |
+| 183 | 2026-06-16 | [Lawful Design](digests/2026-06-16-lawful-design.md) | design, product | ★★★☆☆ | Legal requirements are design constraints; involve legal early, and design consent explicitly (clickwrap over browsewrap) since courts judge the interaction. |
+| 182 | 2026-06-16 | [Vibe Coder vs Software Engineer](digests/2026-06-16-vibe-coder-vs-software-engineer.md) | ai, engineering, leadership | ★★★★☆ | Vibe coding is for discovery; engineering owns the lifecycle — measure AI-assisted work by "time to safe merge", not time to demo. |
+
+### 2026-06-15
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 181 | 2026-06-15 | [Why AI Hasn't Replaced Software Engineers, and Won't](digests/2026-06-15-why-ai-hasnt-replaced-software-engineers.md) | ai, engineering, business | ★★★★☆ | AI compresses the "execute" layer of the decide–execute–deliver sandwich; deciding and delivering resist automation, and AI-layoff headlines are mostly AI washing. |
+| 180 | 2026-06-15 | [The Flaw Is the Feature](digests/2026-06-15-the-flaw-is-the-feature.md) | design, ai | ★★★☆☆ | When AI makes polish free, flawlessness stops impressing; distinctive human choices and a little imperfection make work memorable. |
+
 ### 2026-06-14
 
 | # | Date | Title | Tags | Rating | Summary |
@@ -180,6 +198,13 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 30 | 2026-06-13 | [Boost Design Autonomy with an Information Pipeline](digests/2026-06-13-boost-design-autonomy-with-an-information-pipeline.md) | design, product, leadership | ★★★☆☆ | Designers who gain product influence treat information-gathering as a deliberate weekly system — tracker, relationships, shared spaces — not a passive side activity. |
 | 29 | 2026-06-13 | [Open Web vs AI: What Can W3C Do?](digests/2026-06-13-open-web-vs-ai-what-can-w3c-do.md) | ai, engineering, business | ★★★☆☆ | AI crawlers cost publishers money and AI summaries cut their revenue — W3C is exploring standards for compensation, attribution, and open agent protocols. |
 | 28 | 2026-06-13 | [On Being a Designer in the Most Interesting, Exhausting Moment of Our Careers](digests/2026-06-13-on-being-a-designer-in-the-most-interesting-exhausting-moment.md) | design, ai, leadership | ★★★☆☆ | Taste and judgment are now the scarcest designer skills — AI raises the quality floor, so the value is in knowing which output is worth keeping and which problem is worth solving. |
+
+### 2026-06-12
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 179 | 2026-06-12 | [Exploring vs Exploiting](digests/2026-06-12-exploring-vs-exploiting.md) | product, leadership | ★★★☆☆ | Discovery has two modes — narrow, fast exploiting of known problems and broad, slow exploring of new bets; most teams neglect exploring. |
+| 178 | 2026-06-12 | [Single Responsibility, the Distorted Principle](digests/2026-06-12-single-responsibility-the-distorted-principle.md) | engineering | ★★★☆☆ | SRP means one reason to change (one actor), not one tiny thing per class; patterns are for specific contexts, avoiding both over- and underengineering. |
 
 ### 2026-06-11
 
