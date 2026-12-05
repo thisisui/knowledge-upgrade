@@ -18,10 +18,38 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-24
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 274 | 2026-07-24 | [On Layout Choreography](digests/2026-07-24-on-layout-choreography.md) | design, engineering | ★★★☆☆ | Layout animation (FLIP, Motion layout) keeps users oriented as lists change. |
+
+### 2026-07-23
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 273 | 2026-07-23 | [Setting Type Like a Printed Page](digests/2026-07-23-setting-type-like-a-printed-page.md) | design, engineering | ★★★☆☆ | Print-quality web type: fluid scales, text-wrap, initial-letter, optical sizing, hanging punctuation. |
+| 272 | 2026-07-23 | [A Side Project Is the Fastest Way to Upskill in the Age of AI](digests/2026-07-23-side-project-fastest-way-to-upskill.md) | ai, product, leadership | ★★☆☆☆ | Build a side project end to end — the fastest way to learn in the AI era. |
+| 271 | 2026-07-23 | [AI Personality Is a Design Problem](digests/2026-07-23-ai-personality-is-a-design-problem.md) | ai, design, product | ★★★★☆ | Design AI personality deliberately: a layered stack and negotiated control, not a fixed persona. |
+
+### 2026-07-22
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 270 | 2026-07-22 | [Use Cases for aria-expanded](digests/2026-07-22-use-cases-for-aria-expanded.md) | engineering, design | ★★★☆☆ | When aria-expanded applies, native alternatives, and why pop-ups use other attributes. |
+| 269 | 2026-07-22 | [Which AI Actually Reads Your Site? Two Months of LLM Traffic Measured](digests/2026-07-22-which-ai-actually-reads-your-site.md) | ai, engineering | ★★★★☆ | Real agent traffic data: content negotiation beats llms.txt; coding agents want Markdown. |
+| 268 | 2026-07-22 | [Building Accessibility into a Canvas-Based Product](digests/2026-07-22-figma-accessibility-canvas-based-product.md) | engineering, design | ★★★★☆ | Figma's Mirror DOM: synced, positioned accessible elements for a canvas-rendered app. |
+| 267 | 2026-07-22 | [Low- and Mid-Tier Mobile for the Real World (2026)](digests/2026-07-22-low-and-mid-tier-mobile-2026.md) | engineering | ★★★☆☆ | Galaxy A17 (low) and A56 (mid) as 2026's real-world performance test phones. |
+| 266 | 2026-07-22 | [Rebuilding FIFA's Standings Layout with CSS Subgrid](digests/2026-07-22-rebuilding-fifa-standings-with-css-subgrid.md) | engineering, design | ★★★☆☆ | FIFA's bracket rebuilt with CSS subgrid, negative line numbers and flexbox. |
+| 265 | 2026-07-22 | [Against Design System Federation](digests/2026-07-22-against-design-system-federation.md) | design, leadership | ★★★☆☆ | Federated design systems rarely deliver; keep central ownership and treat federation as an aspect. |
+| 264 | 2026-07-22 | [The Shape of Apps](digests/2026-07-22-the-shape-of-apps.md) | design | ★★☆☆☆ | Apple's squircle-only Mac icons: a trade-off between individuality and system harmony. |
+
 ### 2026-07-21
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 263 | 2026-07-21 | [Handling Concurrency on the Web with Web Locks API](digests/2026-07-21-web-locks-api-concurrency.md) | engineering | ★★★☆☆ | Web Locks API as a browser-native mutex to coordinate uploads across tabs. |
+| 262 | 2026-07-21 | [How a Fake Interview's Coding Challenge Steals Credentials](digests/2026-07-21-fake-coding-interview-malware.md) | engineering | ★★★★☆ | Fake recruiter coding challenges hide credential-stealing malware in SVGs — never run them unchecked. |
 | 261 | 2026-07-21 | [The Self-Driving Company](digests/2026-07-21-the-self-driving-company.md) | ai, engineering, business | ★★★★☆ | Replit's agents across the company: tripled output, loops at scale, build over buy. |
 
 ### 2026-07-20
