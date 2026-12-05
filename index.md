@@ -5,6 +5,18 @@ title: Knowledge Digests
 
 A personal reading log. Each entry is a short summary of an article worth remembering — what it says, why it matters, and what to do differently as a result.
 
+### 2026-12-04
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 176 | 2026-12-04 | [Agent Harness Engineering (The Batch #382)](digests/2026-12-04-agent-harness-engineering.md) | ai, agents, learning | ★★★★☆ | Andrew Ng's one-hour course on wrapping an LLM with context, tools, guardrails and memory, with a hands-on build using a coding agent. |
+
+### 2026-12-03
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
+
 ### 2026-07-03
 
 | # | Date | Title | Tags | Rating | Summary |
