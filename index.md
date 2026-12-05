@@ -18,6 +18,21 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-07
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 224 | 2026-07-07 | [Learning to Code Is Still Worthwhile](digests/2026-07-07-learning-to-code-is-still-worthwhile.md) | engineering | ★★☆☆☆ | Coding is still worth learning — for thinking skills and as a creative medium. |
+| 223 | 2026-07-07 | [A Global Workspace in Language Models](digests/2026-07-07-a-global-workspace-in-language-models.md) | ai, research, must-read | ★★★★★ | ⭐ Anthropic finds a 'J-space' of reportable, controllable internal thoughts in Claude. |
+
+### 2026-07-06
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 222 | 2026-07-06 | [Design Systems Are No Longer Optional](digests/2026-07-06-design-systems-are-no-longer-optional.md) | ai, design, engineering | ★★★★☆ | Design systems become the AI's source of truth: constraints in the repo plus feedback loops. |
+| 221 | 2026-07-06 | [Code Is the Easy Part, or How We Refactored Half the Business to Fix a Janky Script](digests/2026-07-06-code-is-the-easy-part.md) | engineering, leadership | ★★★☆☆ | Fixing invoicing meant fixing the data model and processes, shipped as a roadmap. |
+| 220 | 2026-07-06 | [Understanding Is the New Bottleneck](digests/2026-07-06-understanding-is-the-new-bottleneck.md) | ai, engineering, devex | ★★★★☆ | Techniques for understanding agent-written code: explainers, quizzes, micro-worlds, shared spaces. |
+
 ### 2026-07-03
 
 | # | Date | Title | Tags | Rating | Summary |
@@ -91,6 +106,8 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 219 | 2026-06-25 | [The AI Steering Layer](digests/2026-06-25-the-ai-steering-layer.md) | ai, design, engineering | ★★★★☆ | Shared context (tokens, agents.md, skills, retrieval) that keeps AI output on-brand across a team. |
+| 218 | 2026-06-25 | [Less Is More, More or Less](digests/2026-06-25-less-is-more-more-or-less.md) | ai, design, product | ★★★☆☆ | With AI making 'more' cheap, knowing what not to build is the key skill. |
 | 96 | 2026-06-25 | [Framework-agnostic Design Systems: A Practical Approach to Web Components](digests/2026-06-25-framework-agnostic-design-systems-a-practical-approach-to-web-components.md) | engineering, design, devex | ★★★★☆ | Build the lowest-level design-system pieces as framework-free web components (a browser standard) so a future React/Vue switch never forces a rebuild; keep them "dumb" and declarative, push state/reactivity to app-level components, and treat the browser — not Figma — as source of truth. |
 | 95 | 2026-06-25 | [Hocuspocus Overview](digests/2026-06-25-hocuspocus-overview.md) | engineering, tooling, devex | ★★★☆☆ | Open-source WebSocket backend that adds Google-Docs-style real-time collaboration to your app; built on Y.js CRDTs (which merge concurrent edits conflict-free regardless of order), editor-agnostic (Tiptap, ProseMirror, Slate, Quill, Monaco), offline-first, scales to millions via Redis. |
 | 94 | 2026-06-25 | [Using AI to Write Better Code More Slowly](digests/2026-06-25-using-ai-to-write-better-code-more-slowly.md) | ai, engineering, devex | ★★★★☆ | Invert the "AI = faster, sloppier" framing: deliberately slow down and run several different AI models (Claude, Codex, Bugbot) to review each code change and rank bugs by severity — multiple models cut hallucinated bugs, and fixing real ones deepens your grasp of the codebase. |
@@ -107,6 +124,18 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 83 | 2026-06-25 | [Cynicism is a Luxury; Hope is a Necessity](digests/2026-06-25-cynicism-is-a-luxury-hope-is-a-necessity.md) | design, leadership | ★★★☆☆ | A working system disappears from view — so not having to think about a system signals it serves you; modern tech is "machinery for not-looking", cynicism is disengagement dressed as wisdom, and hope is a discipline, not a mood. |
 | 82 | 2026-06-25 | [Figma Agent: A First Look](digests/2026-06-25-figma-agent-a-first-look.md) | ai, design, tooling | ★★★☆☆ | Hands-on beta review: Figma's in-canvas AI agent nails layout-driven work (slide decks, signup flows, colour variables) but fails at precise craft (icons, logos); slow iteration makes it a first-draft tool, with a warning to protect design fundamentals. |
 | 81 | 2026-06-25 | [Why I Don't Use Icon Fonts in Figma](digests/2026-06-25-why-i-dont-use-icon-fonts-in-figma.md) | design, tooling | ★★☆☆☆ | Seven reasons to store icons as SVG components instead of icon fonts in Figma — visual previews, fuzzy search, instance swapping, multi-colour, and easier team sharing all favour SVG; the only icon-font edge (inline-with-text) breaks in Figma anyway. |
+
+### 2026-06-24
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 217 | 2026-06-24 | [Ending Responsive Images](digests/2026-06-24-ending-responsive-images.md) | engineering | ★★★☆☆ | Lazy loading plus sizes=auto and Client Hints simplify responsive images below the fold. |
+| 216 | 2026-06-24 | [Improving Card Patterns with Anchor Positioning](digests/2026-06-24-improving-card-patterns-with-anchor-positioning.md) | engineering, design | ★★★☆☆ | Anchor positioning makes accessible clickable cards with secondary actions easier. |
+| 215 | 2026-06-24 | [Your Grid Lanes Will Likely Fail WCAG 2.4.3](digests/2026-06-24-grid-lanes-will-likely-fail-wcag-2-4-3.md) | engineering, design | ★★★☆☆ | CSS Grid Lanes can break focus order; reading-flow isn't usable with it yet. |
+| 214 | 2026-06-24 | [PACT: Anonymous Credentials for the Web](digests/2026-06-24-pact-anonymous-credentials-for-the-web.md) | engineering, research | ★★★☆☆ | Mozilla's proposal for privacy-preserving anti-abuse tokens as CAPTCHAs fail against AI bots. |
+| 213 | 2026-06-24 | [Modern CSS Theming with light-dark(), contrast-color(), and Style Queries](digests/2026-06-24-modern-css-theming.md) | engineering, design | ★★★★☆ | Theming from one colour with light-dark(), contrast-color() and style queries. |
+| 212 | 2026-06-24 | [From Olivetti to Instagram: A Short History of Modern Brand Design](digests/2026-06-24-a-short-history-of-modern-brand-design.md) | design | ★★☆☆☆ | Branding history from industrial-age marks to systematic corporate identity and digital brands. |
+| 211 | 2026-06-24 | [Consistency, But in Excellence Not Appearance](digests/2026-06-24-consistency-but-in-excellence-not-appearance.md) | design | ★★★☆☆ | Consistency of appearance can cap quality; aim for a consistency of excellence instead. |
 
 ### 2026-06-23
 
