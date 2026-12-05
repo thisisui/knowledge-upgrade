@@ -18,10 +18,44 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-08-07
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 318 | 2026-08-07 | [Something Is Changing in the Unit Economics of Software](digests/2026-08-07-unit-economics-of-software-changing.md) | ai, business, product | ★★★☆☆ | AI inference makes software margins a model-choice trade-off between cost and quality. |
+| 317 | 2026-08-07 | [The Naked Designer: What Happens When You Can't Hide Behind Craft](digests/2026-08-07-the-naked-designer-cant-hide-behind-craft.md) | design, ai | ★★☆☆☆ | As AI makes craft cheap, designers must lead with a point of view. |
+| 316 | 2026-08-07 | [The Hierarchy of Competence](digests/2026-08-07-the-hierarchy-of-competence.md) | leadership | ★★★☆☆ | Nine ordered stages of competence, each removing a job from your manager. |
+
+### 2026-08-06
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 315 | 2026-08-06 | [Code, Craft, and the Making of Nested Folders](digests/2026-08-06-figma-code-craft-nested-folders.md) | product, engineering, design | ★★★☆☆ | Figma shipped nested folders by leading with code as the proposal and blurring roles. |
+| 314 | 2026-08-06 | [The Last Product Design Tool](digests/2026-08-06-the-last-product-design-tool.md) | ai, design, tooling | ★★★☆☆ | Wireframes are back: agents map sketches onto real design-system components in the browser. |
+
+### 2026-08-05
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 313 | 2026-08-05 | [The Difference Between a Button and a Link](digests/2026-08-05-difference-between-a-button-and-a-link.md) | engineering, design | ★★★☆☆ | Links are destinations, buttons are actions — and a proposal to let buttons navigate natively. |
+| 312 | 2026-08-05 | [TIME Is Serving AI Bots a Different Website, With Ads Built In](digests/2026-08-05-time-serves-ai-bots-a-different-website.md) | ai, engineering, business | ★★★☆☆ | TIME serves AI bots Markdown with token-counted ads and sponsored content humans don't see. |
+| 311 | 2026-08-05 | [Web Security Is Too Hard](digests/2026-08-05-web-security-is-too-hard.md) | engineering, design | ★★★☆☆ | A legitimate Cloudflare flow looked like phishing — design trust signals carefully. |
+| 310 | 2026-08-05 | [5 Best Practices for Preventing Chaos in Tailwind CSS](digests/2026-08-05-best-practices-preventing-chaos-in-tailwind.md) | engineering, design | ★★★☆☆ | Semantic tokens, sorted classes and fixed variants keep Tailwind projects sane. |
+| 309 | 2026-08-05 | [The CSS lh Unit](digests/2026-08-05-the-css-lh-unit.md) | engineering, design | ★★★☆☆ | Practical uses of the lh unit for spacing, lines, floats and icon sizing. |
+| 308 | 2026-08-05 | [Gap Decorations Are Now Available, Here's What's New](digests/2026-08-05-css-gap-decorations-now-available.md) | engineering, design | ★★★☆☆ | Gap decorations (row-rule/column-rule) land in Chromium 149 — dividers without hacks. |
+| 307 | 2026-08-05 | [Styling the Navigation: Declarative Route and Navigation Matching in CSS](digests/2026-08-05-styling-the-navigation-route-matching-css.md) | engineering, design | ★★★☆☆ | Proposed @route/@navigation and :link-to() for navigation-aware CSS and View Transitions. |
+| 306 | 2026-08-05 | [The Plateau of Sad Gray Icons](digests/2026-08-05-the-plateau-of-sad-gray-icons.md) | ai, design, engineering | ★★★★☆ | Generic AI UI comes from missing context — use decision trees and canonical examples, not 'taste'. |
+
 ### 2026-08-04
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 305 | 2026-08-04 | [Adding Go's defer to the TypeScript Compiler](digests/2026-08-04-adding-go-defer-to-typescript-compiler.md) | engineering | ★★☆☆☆ | Forking tsc to add Go's defer — and why 'using' is the better fit. |
+| 304 | 2026-08-04 | [cdnjs at 9 Billion Requests a Day: A Migration Story](digests/2026-08-04-cdnjs-migration-to-cloudflare-developer-platform.md) | engineering | ★★☆☆☆ | cdnjs consolidated onto R2, KV, Workflows and Queues for a simpler, observable pipeline. |
+| 303 | 2026-08-04 | [Your JSON Is Lying to You](digests/2026-08-04-your-json-is-lying-to-you.md) | engineering | ★★★☆☆ | How JSON silently loses precision, types and fields — and how to design a safe wire format. |
+| 302 | 2026-08-04 | [Your SPA Is Leaking Memory. Soak Test It](digests/2026-08-04-spa-memory-leaks-soak-test.md) | engineering | ★★★☆☆ | Playwright soak tests that loop a flow and assert on listener/DOM counts to catch leaks. |
+| 301 | 2026-08-04 | [The Secure Way to Release an npm Package in 2026](digests/2026-08-04-secure-way-to-release-an-npm-package-2026.md) | engineering, devex | ★★★★☆ | Trusted + staged publishing, hardware 2FA approval and pinned actions to secure npm releases. |
+| 300 | 2026-08-04 | [Let's Make the Worst htmx Ever](digests/2026-08-04-lets-make-the-worst-htmx-ever.md) | engineering | ★★☆☆☆ | A minimal htmx clone shows the core: scan, request, swap — plus plugin hooks. |
 | 299 | 2026-08-04 | [Building an Accessible Modal Dialog on the Native <dialog>](digests/2026-08-04-accessible-modal-dialog-on-native-dialog.md) | engineering, design | ★★★★☆ | Step-by-step accessible modal on native <dialog>: labelling, focus, closing, animation. |
 | 298 | 2026-08-04 | [Tips on Designing Inclusively for Speech Impediments](digests/2026-08-04-designing-inclusively-for-speech-impediments.md) | design | ★★☆☆☆ | Offer non-voice alternatives and tolerant voice UIs for people with speech impediments. |
 | 297 | 2026-08-04 | [Designing for People with Anxiety](digests/2026-08-04-designing-for-people-with-anxiety.md) | design | ★★★☆☆ | Reduce time pressure, dark patterns and uncertainty to design for anxious users. |
