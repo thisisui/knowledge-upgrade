@@ -18,6 +18,29 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-21
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 261 | 2026-07-21 | [The Self-Driving Company](digests/2026-07-21-the-self-driving-company.md) | ai, engineering, business | ★★★★☆ | Replit's agents across the company: tripled output, loops at scale, build over buy. |
+
+### 2026-07-20
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 260 | 2026-07-20 | [Earning Taste and Judgment](digests/2026-07-20-earning-taste-and-judgment.md) | ai, engineering, leadership | ★★★★☆ | Agents took the reps that built judgment — juniors now need to earn taste on purpose. |
+| 259 | 2026-07-20 | [Designing with Web Standards: The Playbook for This AI Moment](digests/2026-07-20-designing-with-web-standards-playbook-for-ai.md) | ai, design, product | ★★★☆☆ | AI UI needs a web-standards moment: shared components for reasoning, sources and uncertainty. |
+| 258 | 2026-07-20 | [Designers Are Sharpening Knives for the Wrong Fight](digests/2026-07-20-designers-are-sharpening-knives-for-the-wrong-fight.md) | ai, product, design | ★★★☆☆ | AI made building free; deciding what to build is now the skill that matters. |
+| 257 | 2026-07-20 | [The Interface Has Left the Building](digests/2026-07-20-the-interface-has-left-the-building.md) | ai, design, product | ★★★★☆ | Chat, voice and agentic UX: GUI vs conversation, plan visibility, progressive delegation, override. |
+| 256 | 2026-07-20 | [AX Is Just the Orchestration Layer](digests/2026-07-20-ax-is-just-the-orchestration-layer.md) | ai, design, product | ★★★☆☆ | Agentic UX moves design work below the screen, into the orchestration layer. |
+
+### 2026-07-17
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 255 | 2026-07-17 | [Design Systems Need Evals](digests/2026-07-17-design-systems-need-evals.md) | ai, design, engineering, must-read | ★★★★★ | ⭐ Turn design-system rules into eval suites of agent tasks with mechanical and judgement checks. |
+| 254 | 2026-07-17 | [Against Bigness](digests/2026-07-17-against-bigness.md) | leadership, business, product | ★★★☆☆ | Innovation survives when it's small and boring enough not to trigger the organisational immune system. |
+
 ### 2026-07-16
 
 | # | Date | Title | Tags | Rating | Summary |
