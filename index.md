@@ -108,10 +108,22 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 82 | 2026-06-25 | [Figma Agent: A First Look](digests/2026-06-25-figma-agent-a-first-look.md) | ai, design, tooling | ★★★☆☆ | Hands-on beta review: Figma's in-canvas AI agent nails layout-driven work (slide decks, signup flows, colour variables) but fails at precise craft (icons, logos); slow iteration makes it a first-draft tool, with a warning to protect design fundamentals. |
 | 81 | 2026-06-25 | [Why I Don't Use Icon Fonts in Figma](digests/2026-06-25-why-i-dont-use-icon-fonts-in-figma.md) | design, tooling | ★★☆☆☆ | Seven reasons to store icons as SVG components instead of icon fonts in Figma — visual previews, fuzzy search, instance swapping, multi-colour, and easier team sharing all favour SVG; the only icon-font edge (inline-with-text) breaks in Figma anyway. |
 
+### 2026-06-23
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 210 | 2026-06-23 | [How an Underrated Refactor Saved 90% Memory Usage](digests/2026-06-23-tanstack-table-v9-memory-refactor.md) | engineering | ★★★☆☆ | TanStack Table V9 handles ~10× more rows thanks to leaner row/cell objects. |
+| 209 | 2026-06-23 | [Virtual Scrolling for Billions of Rows](digests/2026-06-23-virtual-scrolling-for-billions-of-rows.md) | engineering | ★★★☆☆ | Five techniques behind HighTable for scrolling huge tables accessibly. |
+| 208 | 2026-06-23 | [Tooltips That Work for Everyone](digests/2026-06-23-tooltips-that-work-for-everyone.md) | design, engineering | ★★★☆☆ | Tested tooltip patterns: aria-describedby for simple text, dialogs for rich content. |
+| 207 | 2026-06-23 | [A11Y.md: An Accessibility Context System for Developers and AI](digests/2026-06-23-a11y-md-accessibility-context-system.md) | ai, engineering, tooling | ★★★★☆ | Accessibility as always-loaded agent context — constraints, not skills. |
+| 206 | 2026-06-23 | [AI-Generated UI Is Inaccessible by Default](digests/2026-06-23-ai-generated-ui-is-inaccessible-by-default.md) | ai, engineering, devex | ★★★★☆ | Five-layer enforcement to make AI-generated UI accessible. |
+
 ### 2026-06-22
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 205 | 2026-06-22 | [Why I Email Complete Strangers](digests/2026-06-22-why-i-email-complete-strangers.md) | leadership | ★★☆☆☆ | Cold emails as a durable, direct way to learn from people you admire. |
+| 204 | 2026-06-22 | [The New Software Lifecycle](digests/2026-06-22-the-new-software-lifecycle.md) | ai, engineering, devex, must-read | ★★★★★ | ⭐ Agent = model + harness; context engineering and evals as the core of AI-assisted engineering. |
 | 80 | 2026-06-22 | [The Inference Shift](digests/2026-06-22-the-inference-shift.md) | ai, business, research | ★★★★☆ | AI hardware is splitting into two markets: latency-first (human-facing responses, Nvidia's turf) and capacity-first (agentic long-running tasks, cheaper chips) — Nvidia's dominance is structurally challenged by the second. |
 | 79 | 2026-06-22 | [I'm Going Back to Writing Code by Hand](digests/2026-06-22-im-going-back-to-writing-code-by-hand.md) | ai, engineering, devex | ★★★★☆ | 7-month AI-assisted project ended in a full rewrite — "AI builds features, not architecture"; the fix is writing CLAUDE.md with ownership rules and interfaces before any code is generated. |
 | 78 | 2026-06-22 | [9 Accessibility Myths and Pushbacks and How to Answer Them](digests/2026-06-22-9-accessibility-myths-and-pushbacks-and-how-to-answer-them.md) | design, product, leadership | ★★★☆☆ | Data-backed rebuttals to 9 common accessibility objections — key stats: 16% global disability prevalence, $6.9B/year lost to inaccessibility, fixing in design costs 6.5x less than in development. |
@@ -133,6 +145,8 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 203 | 2026-06-19 | [Can Your AI Pass the Accessibility Test?](digests/2026-06-19-can-your-ai-pass-the-accessibility-test.md) | ai, design, engineering | ★★★★☆ | AI accelerates your existing process — build accessibility in before scaling with AI. |
+| 202 | 2026-06-19 | [Haptics Design and Implementation](digests/2026-06-19-haptics-design-and-implementation.md) | design, engineering | ★★☆☆☆ | Microsoft guidance on contextual haptics in Windows 11 and when they help. |
 | 64 | 2026-06-19 | [Ten data-backed truths of UX ROI](digests/2026-06-19-ten-data-backed-truths-of-ux-roi.md) | design, product, business | ★★★☆☆ | Design bugs cost 100x more to fix post-launch; 5-person tests find 85% of issues; $1 UX investment returns ~$100 — reference numbers for making the business case for design. |
 | 63 | 2026-06-19 | [Collaborative steering](digests/2026-06-19-collaborative-steering.md) | ai, product, leadership | ★★★☆☆ | Individual AI optimization across a team produces fragmented products — the shared config layer (prompts, markdown, MCP) is the new team coordination surface. |
 | 62 | 2026-06-19 | [Stack Overflow: when we stop asking](digests/2026-06-19-stack-overflow-when-we-stop-asking.md) | ai, engineering, business | ★★★☆☆ | Stack Overflow collapsed due to hostile moderation first, AI second — the real risk is the feedback loop: less public Q&A means less training data for AI on evolving tech. |
