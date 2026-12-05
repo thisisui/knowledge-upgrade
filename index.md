@@ -161,10 +161,34 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 39 | 2026-06-19 | [Design from the Inside](digests/2026-06-19-design-from-the-inside.md) | design, product, engineering | ★★★★☆ | Working directly in the codebase instead of design tools collapses the gap between decision and shipped result — push changes for review rather than seeking approval for mock-ups. |
 | 38 | 2026-06-19 | [Agent-Native Product Management](digests/2026-06-19-agent-native-product-management.md) | ai, product, engineering | ★★★★☆ | AI agents handle ticket writing, SQL queries, and metric reports — the PM's job shifts from writing documents to having structured conversations with agents that produce sharper output. |
 
+### 2026-06-18
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 201 | 2026-06-18 | [The Architecture of Focus](digests/2026-06-18-the-architecture-of-focus.md) | leadership, engineering | ★★★☆☆ | Your calendar is a design document: a day of hour-long fragments yields almost no deep work, so protect long maker blocks. |
+| 200 | 2026-06-18 | [The Web We Know Is Going to Disappear](digests/2026-06-18-the-web-we-know-is-going-to-disappear.md) | product, business | ★★☆☆☆ | Like floppies, BBSs and Flash before it, the open web of search and browsing is being replaced by more centralised AI chat interfaces. |
+| 199 | 2026-06-18 | [You Got Faster. Your Company Didn't.](digests/2026-06-18-you-got-faster-your-company-didnt.md) | ai, leadership | ★★★★☆ | Unedited AI drafts push verification onto every reader; edit, verify and be able to defend every line before you share. |
+
+### 2026-06-17
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 198 | 2026-06-17 | [Prop For That](digests/2026-06-17-prop-for-that.md) | engineering, tooling | ★★☆☆☆ | A small library that exposes JS-only data (pointer, sizes, input state, battery…) to CSS as live custom properties via a data attribute. |
+| 197 | 2026-06-17 | [Improvements to Web for AI Should Benefit All Users](digests/2026-06-17-improvements-to-web-for-ai-should-benefit-all-users.md) | ai, engineering, design | ★★★★☆ | Make sites agent-friendly through HTML and ARIA semantics that also help assistive tech, rather than AI-only APIs like WebMCP. |
+| 196 | 2026-06-17 | [Demystifying the View Transition Pseudo Tree](digests/2026-06-17-demystifying-the-view-transition-pseudo-tree.md) | engineering | ★★★☆☆ | The `::view-transition` group/image-pair/old/new tree explained — and why the root overlay blocks interaction during transitions. |
+| 195 | 2026-06-17 | [The Golden Rule of Customizable Select](digests/2026-06-17-the-golden-rule-of-customizable-select.md) | engineering, design | ★★★☆☆ | Always give styled `<option>`s text or an accessible label — icon-only options hurt UX, accessibility and older browsers. |
+| 194 | 2026-06-17 | [The Scope of CSS @function](digests/2026-06-17-the-scope-of-css-function.md) | engineering | ★★★☆☆ | CSS functions read custom properties from wherever they're called, like a closure — enabling context-aware utilities for components. |
+| 193 | 2026-06-17 | [Introducing the MDN MCP Server](digests/2026-06-17-introducing-the-mdn-mcp-server.md) | ai, tooling, devex | ★★★★☆ | Experimental MCP server giving coding agents current MDN docs and browser-compat data, fixing training-cutoff gaps on web features. |
+| 192 | 2026-06-17 | [What Figma Made Visible](digests/2026-06-17-what-figma-made-visible.md) | design, ai, leadership | ★★★☆☆ | Figma let designers hold and see structure (components, styles, inheritance); AI output can look intentional without that understanding. |
+| 191 | 2026-06-17 | [Every Frame Perfect](digests/2026-06-17-every-frame-perfect.md) | design, engineering | ★★★☆☆ | Any mid-animation screenshot should make sense; janky in-between frames quietly erode trust in an app. |
+
 ### 2026-06-16
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 190 | 2026-06-16 | [TypeScript Performance in TanStack Table V9](digests/2026-06-16-typescript-performance-in-tanstack-table-v9.md) | engineering, devex | ★★★☆☆ | V9's modular types slowed editors; measuring and targeted fixes cut type-checking work by 62–86%. |
+| 189 | 2026-06-16 | [Code Is Cheap(er)](digests/2026-06-16-code-is-cheaper.md) | ai, engineering | ★★★★☆ | AI made writing code cheap but understanding it expensive; keep LLM changes small enough to understand, except mechanical refactors. |
+| 188 | 2026-06-16 | [Flow for TypeScript Users in 2026](digests/2026-06-16-flow-for-typescript-users-in-2026.md) | engineering, tooling | ★★☆☆☆ | Flow's syntax now mirrors TypeScript's, adds exhaustive `match` and React component/hook syntax, and keeps safer defaults. |
 | 187 | 2026-06-16 | [The Layers of AI Experience](digests/2026-06-16-the-layers-of-ai-experience.md) | ai, design, product, must-read | ★★★★★ | ⭐ AI products are shaped by six layers — UI, context, harness, model, governance and emergence — so design must reach into what the model knows and can do, not just the interface. |
 | 186 | 2026-06-16 | [Designing Nested Tables](digests/2026-06-16-designing-nested-tables.md) | design | ★★★☆☆ | Nest rows only when users need parent and child data together for a task, keep it to one or two levels, and make state and hierarchy obvious. |
 | 185 | 2026-06-16 | [Removing Nested Modals From Digital Products](digests/2026-06-16-removing-nested-modals-from-digital-products.md) | design | ★★★☆☆ | Stacked modals remove the one-click exit, confuse back-button behaviour and waste space; solve the root problem with a single-layer pattern instead. |
