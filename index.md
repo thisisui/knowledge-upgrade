@@ -18,10 +18,32 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-09
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 236 | 2026-07-09 | [Stop Reporting UX Activity and Report Business Outcomes](digests/2026-07-09-stop-reporting-ux-activity-report-business-outcomes.md) | design, business, leadership | ★★★☆☆ | Report UX in business terms — revenue, cost, risk, speed, retention — not activity. |
+| 235 | 2026-07-09 | [Most AI Work Can Wait](digests/2026-07-09-most-ai-work-can-wait.md) | ai, engineering, business | ★★★★☆ | Route AI work by task: classifier, router and model selector; most work runs on cheap or async models. |
+
+### 2026-07-08
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 234 | 2026-07-08 | [Designing for People with Reading Disabilities](digests/2026-07-08-designing-for-people-with-reading-disabilities.md) | design | ★★★☆☆ | Plain language, layout and typeface choices that help readers with reading disabilities. |
+| 233 | 2026-07-08 | [Fluid Typography with progress()](digests/2026-07-08-fluid-typography-with-progress.md) | engineering, design | ★★★☆☆ | Fluid type with progress() that respects users' font-size settings. |
+| 232 | 2026-07-08 | [Get Ready for the Powerful CSS border-shape Property](digests/2026-07-08-css-border-shape-property.md) | engineering, design | ★★☆☆☆ | border-shape makes borders and shadows follow custom shapes (Chromium-only). |
+| 231 | 2026-07-08 | [Getting Started with Anchor Positioning](digests/2026-07-08-getting-started-with-anchor-positioning.md) | engineering, design | ★★★★☆ | Clear tutorial on CSS anchor positioning, fallbacks and flipping tooltips. |
+| 230 | 2026-07-08 | [The Descent: What Happened to the Frontend While You Weren't Watching](digests/2026-07-08-the-descent-what-happened-to-the-frontend.md) | engineering | ★★★☆☆ | Two decades of frontend tooling explained, and a drift back to server-rendered HTML. |
+
 ### 2026-07-07
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 229 | 2026-07-07 | [Design Engineering](digests/2026-07-07-design-engineering.md) | design, engineering, leadership | ★★★☆☆ | Design engineers now own the gap from intent to shipped product, helped by coding agents. |
+| 228 | 2026-07-07 | [What Is Product Craft in the Age of AI and Design Systems?](digests/2026-07-07-product-craft-in-the-age-of-ai-and-design-systems.md) | design, leadership | ★★★☆☆ | Design systems raise the quality floor; product-team craft sets the ceiling. |
+| 227 | 2026-07-07 | [W-Key in Frontend: How Medal Cut Its Electron Bundle from 40MB to 2.7MB](digests/2026-07-07-medal-electron-bundle-40mb-to-2-7mb.md) | engineering, devex | ★★★☆☆ | Monorepo, Vite, deleting code and killing barrel files cut an Electron bundle from 40MB to 2.7MB. |
+| 226 | 2026-07-07 | [Working With AI: A Concrete Example](digests/2026-07-07-working-with-ai-a-concrete-example.md) | ai, engineering | ★★★★☆ | A real bug fix with AI: great at investigation and tests, weak at clean solutions. |
+| 225 | 2026-07-07 | [What's New in ECMAScript 2026](digests/2026-07-07-whats-new-in-ecmascript-2026.md) | engineering | ★★★☆☆ | ES2026 roundup: Array.fromAsync, Math.sumPrecise, Base64 on Uint8Array, iterator sequencing, Map upsert. |
 | 224 | 2026-07-07 | [Learning to Code Is Still Worthwhile](digests/2026-07-07-learning-to-code-is-still-worthwhile.md) | engineering | ★★☆☆☆ | Coding is still worth learning — for thinking skills and as a creative medium. |
 | 223 | 2026-07-07 | [A Global Workspace in Language Models](digests/2026-07-07-a-global-workspace-in-language-models.md) | ai, research, must-read | ★★★★★ | ⭐ Anthropic finds a 'J-space' of reportable, controllable internal thoughts in Claude. |
 
