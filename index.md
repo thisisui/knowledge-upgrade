@@ -9,6 +9,7 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 177 | 2026-12-04 | [Will designers be granted access to the code repository?](digests/2026-12-04-designers-in-the-repo.md) | ai, design-systems, workflow, agents | ★★★★☆ | Designer access as graded levels, with agent-built prototypes in a separate space on an AI-operable design system, and the risks to guard against. |
 | 176 | 2026-12-04 | [Agent Harness Engineering (The Batch #382)](digests/2026-12-04-agent-harness-engineering.md) | ai, agents, learning | ★★★★☆ | Andrew Ng's one-hour course on wrapping an LLM with context, tools, guardrails and memory, with a hands-on build using a coding agent. |
 
 ### 2026-12-03
