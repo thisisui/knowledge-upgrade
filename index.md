@@ -7,6 +7,38 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 
 <div id="tag-filters" style="margin-bottom:1rem"></div>
 
+### 2026-06-30
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 113 | 2026-06-30 | [What Is CSS Containment and How Can I Use It?](digests/2026-06-30-what-is-css-containment.md) | engineering, design | ★★★★☆ | The `contain` property tells the browser an element's layout/paint/size/style is independent so it can skip work; `content-visibility` skips off-screen sections — great for cards, tiles, long lists and widgets, risky for anything that overflows. |
+| 112 | 2026-06-30 | [Meet Your Users Where They Are with Obs.js](digests/2026-06-30-meet-your-users-where-they-are-with-obs-js.md) | engineering, product | ★★★☆☆ | Site speed depends on the user's connection, device and battery as much as on your site; Obs.js reads those browser signals so you can serve a lighter experience when conditions are poor. |
+| 111 | 2026-06-30 | [Performance-Optimized Video Embeds with Zero JavaScript](digests/2026-06-30-performance-optimized-video-embeds-with-zero-javascript.md) | engineering | ★★★☆☆ | Put the video iframe inside `<details>` with a thumbnail `<summary>`: it loads only on click, needs no JS, and works above the fold without hurting LCP or causing layout shift. |
+| 110 | 2026-06-30 | [Smarter Website Caching With No-Vary-Search](digests/2026-06-30-smarter-website-caching-with-no-vary-search.md) | engineering | ★★★☆☆ | The experimental `No-Vary-Search` response header tells browsers and CDNs which query parameters (e.g. UTM tags) or parameter order to ignore, so identical pages share one cache entry. |
+| 109 | 2026-06-30 | [CSS vs. JavaScript](digests/2026-06-30-css-vs-javascript-animations.md) | engineering | ★★★☆☆ | JS animations stutter not because of calculation cost but because they run on the busy main thread; CSS and Web Animations API (used by Motion) run separately — prefer them and animate `transform`. |
+| 108 | 2026-06-30 | [Meet containertiming](digests/2026-06-30-containertiming.md) | engineering, tooling | ★★☆☆☆ | Experimental `containertiming` attribute (Bloomberg, in Chrome via Igalia) measures paint timing of whole containers — tables, forms, iframes, cookie banners — not just images and text. |
+| 107 | 2026-06-30 | [You Can't Unit Test for Taste](digests/2026-06-30-you-cant-unit-test-for-taste.md) | ai, engineering | ★★★☆☆ | Building a points-of-interest pipeline with Claude Code: per-milestone specs and fresh short-context sessions worked; the LLM became one signal among many; with no ground truth for "interesting", evaluation needs human judgment. |
+| 106 | 2026-06-30 | [The Problem is Prompt Debt](digests/2026-06-30-the-problem-is-prompt-debt.md) | ai, engineering, devex | ★★★★★ | Patching errors with more prompt text slows iteration, makes prompts unreadable and locks you to one model; define behaviour with evals and metrics and let optimisers (DSPy, GEPA) write the prompts. |
+| 105 | 2026-06-30 | [Figma Just Made Your Design System Debt Everyone's Problem](digests/2026-06-30-figma-just-made-your-design-system-debt-everyones-problem.md) | design, ai, leadership | ★★★★☆ | Every 2026 Figma feature (agent, MCP skills, Code Connect, Make, Check designs) reads from your design system, so its debt now hurts engineers and PMs too — pitch maintenance as the dependency under AI features. |
+
+### 2026-06-29
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 104 | 2026-06-29 | [Do Websites Need to Function Exactly the Same on Every Platform?](digests/2026-06-29-do-websites-need-to-function-exactly-the-same-on-every-platform.md) | engineering, design | ★★★☆☆ | Like pixel-perfect looks before it, identical behaviour everywhere is a false goal: build a baseline, then add input-specific extras (shortcuts, gestures, hover) — the belief is blocking features like interest invokers. |
+| 103 | 2026-06-29 | [Ten Years of Terms and Conditions](digests/2026-06-29-ten-years-of-terms-and-conditions.md) | product, research | ★★☆☆☆ | One person logged every T&C he agreed to for ten years: 821 agreements, ~3 million words, ~215 hours of dense legal reading he claimed to have done. |
+| 102 | 2026-06-29 | [Splitting Atoms & Splitting Hairs](digests/2026-06-29-splitting-atoms-and-splitting-hairs.md) | design, engineering | ★★★☆☆ | Atomic design's real lesson was composition; keep that and drop the molecule-vs-organism taxonomy debates — a system is good if people can understand, trust, use and extend it. |
+| 101 | 2026-06-29 | [Brain the Size of a Planet: Are LLMs Thonking too Hard?](digests/2026-06-29-are-llms-thonking-too-hard.md) | ai, research, engineering | ★★★☆☆ | 26 Claude/GPT model and reasoning-effort combos on security triage: max effort isn't always best (GPT-5.5 medium beat high), function-level input beats whole files, and a multi-model voting council works well. |
+| 100 | 2026-06-29 | [Writing Loops, Not Prompts, Explained](digests/2026-06-29-writing-loops-not-prompts-explained.md) | ai, devex, engineering | ★★★★★ | A loop = intent + context + action + evaluator + memory + stop condition; build one when work repeats and the evaluator is strong — break-even P × N × (S + R) > F — starting with boring repeated pain like CI triage. |
+
+### 2026-06-26
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 99 | 2026-06-26 | [Your Documentation Is Still in Your Mum's Filing Cabinet](digests/2026-06-26-your-documentation-is-still-in-your-mums-filing-cabinet.md) | design, ai, devex | ★★★☆☆ | Folders are storage, not knowledge architecture; people forage by search and links, and AI retrieves by meaning — make docs reachable many ways (metadata, tags, cross-links, clear headings). |
+| 98 | 2026-06-26 | [Your Design System's Newest Author Is an Agent](digests/2026-06-26-your-design-systems-newest-author-is-an-agent.md) | ai, design, engineering | ★★★★☆ | Agents now write to design systems (canvas, tokens, docs, agent files); review is the breaking point — version tokens like an API, describe components by purpose, and give agent-written changes a review owner. |
+| 97 | 2026-06-26 | [Rethinking Figma in an AI world](digests/2026-06-26-rethinking-figma-in-an-ai-world.md) | ai, design, tooling | ★★★☆☆ | As AI pulls product work into code and agent workflows, Config 2026 shows Figma stretching its canvas into code, motion, shaders and agents to stay the centre of product building. |
+
 ### 2026-06-25
 
 | # | Date | Title | Tags | Rating | Summary |
