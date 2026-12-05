@@ -18,6 +18,28 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-14
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 243 | 2026-07-14 | [Visualizing the Systems Behind Our Designs](digests/2026-07-14-visualizing-the-systems-behind-our-designs.md) | design, product | ★★★☆☆ | Systems-thinking tools — iceberg model, feedback loops, behaviour-over-time graphs — for designers. |
+| 242 | 2026-07-14 | [The Future Worth Building Is Human](digests/2026-07-14-the-future-worth-building-is-human.md) | ai, product, research | ★★★☆☆ | Thinking Machines' case for AI that extends human judgment and learns from real work. |
+
+### 2026-07-13
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 241 | 2026-07-13 | [The Hard Things About Design](digests/2026-07-13-the-hard-things-about-design.md) | design, leadership | ★★★☆☆ | Why design is hard: unbounded references, little benefit from repetition, everyone's a critic. |
+| 240 | 2026-07-13 | [DesignOps in the Age of AI: When Governance Becomes Orchestration](digests/2026-07-13-designops-in-the-age-of-ai.md) | ai, design, leadership | ★★★☆☆ | DesignOps moves from governing human process to orchestrating humans and AI. |
+| 239 | 2026-07-13 | [Never Mind the Prompts, Here's the Thinking](digests/2026-07-13-never-mind-the-prompts-heres-the-thinking.md) | ai, design, product | ★★★★☆ | A year of AI-first design: not faster but deeper — and beware the undocumented 'why'. |
+| 238 | 2026-07-13 | [Wait, Who Made This? The Rise of Creative Provenance](digests/2026-07-13-wait-who-made-this.md) | ai, design | ★★☆☆☆ | As AI blurs authorship, provenance and visible process become part of a work's value. |
+
+### 2026-07-10
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 237 | 2026-07-10 | [Ease In, Ease Out, and Everything Between](digests/2026-07-10-ease-in-ease-out-and-everything-between.md) | design, engineering | ★★★☆☆ | cubic-bezier() explained via pen-tool handles; choose easing by where motion should slow. |
+
 ### 2026-07-09
 
 | # | Date | Title | Tags | Rating | Summary |
