@@ -18,10 +18,30 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-16
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 253 | 2026-07-16 | [Punch Yourself in the Face with Reality](digests/2026-07-16-punch-yourself-in-the-face-with-reality.md) | ai, business, product | ★★☆☆☆ | AI speeds building, not validation — don't use it to avoid reality. |
+
+### 2026-07-15
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 252 | 2026-07-15 | [Building a Magical 3D Button](digests/2026-07-15-building-a-magical-3d-button.md) | design, engineering | ★★★☆☆ | A tactile 3D button with layered elements, transforms and per-state easing. |
+| 251 | 2026-07-15 | [Thinking Horizontally in CSS @layer](digests/2026-07-15-thinking-horizontally-in-css-layer.md) | engineering, design | ★★★☆☆ | Layer component tokens (weak), keep scoped styles unlayered — components as peers. |
+| 250 | 2026-07-15 | [Do We Still Need Build Tools for Frontend Dev?](digests/2026-07-15-do-we-still-need-build-tools.md) | engineering, tooling | ★★★☆☆ | Which build-tool jobs browsers now do natively, and what still needs a build step. |
+
 ### 2026-07-14
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 249 | 2026-07-14 | [Reverse Engineering ChatGPT Web: How OpenAI Built for a Billion Users](digests/2026-07-14-reverse-engineering-chatgpt-web.md) | engineering, ai | ★★★☆☆ | chatgpt.com's stack: React Router 7 SSR, mainstream libraries, optimised for time-to-typing. |
+| 248 | 2026-07-14 | [Collaborative Editing in Wordgard](digests/2026-07-14-collaborative-editing-in-wordgard.md) | engineering | ★★★☆☆ | Operational transformation for tree documents in Wordgard, with server-side transforms. |
+| 247 | 2026-07-14 | [In Defense of Polyfills](digests/2026-07-14-in-defense-of-polyfills.md) | engineering | ★★★☆☆ | Polyfills are net positive: they decouple API design, signal demand and help old browsers. |
+| 246 | 2026-07-14 | [Proxy and Reflect: Redefining How Objects Fundamentally Work](digests/2026-07-14-proxy-and-reflect.md) | engineering | ★★★☆☆ | How Proxy traps and Reflect work, ending with a tiny reactive state system. |
+| 245 | 2026-07-14 | [Rewriting Bun in Rust](digests/2026-07-14-rewriting-bun-in-rust.md) | ai, engineering, devex, must-read | ★★★★★ | ⭐ Bun ported from Zig to Rust in 11 days with ~64 agents in implement–review–fix loops. |
+| 244 | 2026-07-14 | [Stop Being the Code Review Bottleneck](digests/2026-07-14-stop-being-the-code-review-bottleneck.md) | ai, engineering, devex | ★★★★☆ | Agent reviewers, PR-babysitting loops, auto-stamps and verifying by observation. |
 | 243 | 2026-07-14 | [Visualizing the Systems Behind Our Designs](digests/2026-07-14-visualizing-the-systems-behind-our-designs.md) | design, product | ★★★☆☆ | Systems-thinking tools — iceberg model, feedback loops, behaviour-over-time graphs — for designers. |
 | 242 | 2026-07-14 | [The Future Worth Building Is Human](digests/2026-07-14-the-future-worth-building-is-human.md) | ai, product, research | ★★★☆☆ | Thinking Machines' case for AI that extends human judgment and learns from real work. |
 
