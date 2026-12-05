@@ -7,10 +7,47 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 
 <div id="tag-filters" style="margin-bottom:1rem"></div>
 
+### 2026-07-03
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 135 | 2026-07-03 | [Google Reader Was Building the Wrong Future](digests/2026-07-03-google-reader-was-building-the-wrong-future.md) | product, business | ★★★☆☆ | Reader's real value was its accidental social network of people you followed; when it died, those links vanished — open protocols like RSS and email are the connections no platform can take away. |
+| 134 | 2026-07-03 | [Principles in Motion](digests/2026-07-03-principles-in-motion.md) | design | ★★☆☆☆ | Figma's brand motion designers on designing with time: rhythm, sound and sequencing direct attention and turn movement into meaning; published alongside Figma Motion. |
+| 133 | 2026-07-03 | [Fintech Engineering Handbook](digests/2026-07-03-fintech-engineering-handbook.md) | engineering | ★★★★☆ | Patterns for software that handles money, built on three rules — no invented data, no lost data, no trust: never use floats, make operations idempotent, reconcile, keep immutable audit trails, verify every webhook. |
+
+### 2026-07-02
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 132 | 2026-07-02 | [How to Design Arrows](digests/2026-07-02-how-to-design-arrows.md) | design | ★★☆☆☆ | Type designers on drawing arrow glyphs that match a typeface: arrows act as a mirror of the font's identity, and when to design them in the process is a deliberate choice. |
+| 131 | 2026-07-02 | [39 Principles for Designing Human-AI Interaction](digests/2026-07-02-39-principles-for-designing-human-ai-interaction.md) | ai, design, product | ★★★★★ | Research-backed checklist for AI UIs and agents: set expectations, show provenance, make output cheap to verify, ask when uncertain, avoid sycophancy, show plans and traces, and bound autonomy by reversibility and stakes. |
+| 130 | 2026-07-02 | [Designing Services for People Who've Lost Trust Online](digests/2026-07-02-designing-services-for-people-whove-lost-trust-online.md) | design, product | ★★★☆☆ | HMRC designer on scam-weary users: design for safety not speed — explain why data is needed, show real-time status, allow slowness and offline options; a longer journey can build confidence. |
+| 129 | 2026-07-02 | [On the Semantic Web](digests/2026-07-02-on-the-semantic-web.md) | engineering, design | ★★★☆☆ | Start from native elements and style them: a real `<button>` or `<details>` gives focus, keyboard, roles and form behaviour that a styled `div` has to fake — and often gets wrong. |
+
+### 2026-07-01
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 128 | 2026-07-01 | [Designed for a Dead Language](digests/2026-07-01-designed-for-a-dead-language.md) | design, product | ★★★☆☆ | Language apps still use a 1788 Prussian method built for reading Latin; the original constraint (grading at scale) vanished but the assumption stayed — question inherited mental models. |
+| 127 | 2026-07-01 | [Halftone in the Browser](digests/2026-07-01-halftone-in-the-browser.md) | design, engineering | ★★☆☆☆ | Recreating print halftones with canvas: sample brightness per grid cell, map it to dot size, swap dot shapes, and see moiré where grids overlap — with interactive demos. |
+| 126 | 2026-07-01 | [The Organizational Cost of Low Taste](digests/2026-07-01-the-organizational-cost-of-low-taste.md) | design, leadership, ai | ★★★☆☆ | With AI making output cheap, the scarce skill is judgment; many "scaling" problems are really a missing shared sense of quality, so nothing gets cut and activity is mistaken for progress. |
+| 125 | 2026-07-01 | [Where to Find the Colors Your Screen Can't Show You](digests/2026-07-01-where-to-find-the-colors-your-screen-cant-show-you.md) | design, research | ★★★☆☆ | Screens fake colour with three primaries matched to our three cone types, so many real colours (especially intense cyans) lie outside any gamut — find them in birds, butterflies and fluorescence. |
+| 124 | 2026-07-01 | [Modes and Themes That Stick](digests/2026-07-01-modes-and-themes-that-stick.md) | engineering, design | ★★★☆☆ | Keep mode (light/dark) and theme (accent) as separate attributes; use radio inputs, a blocking head script against flashes, and localStorage — though the author later removed his toggle as not worth maintaining. |
+| 123 | 2026-07-01 | [WebGL Without a GPU](digests/2026-07-01-webgl-without-a-gpu.md) | engineering, tooling | ★★☆☆☆ | On GPU-less servers, `--use-angle=gl` switches Chrome's WebGL from SwiftShader to Mesa llvmpipe, cutting 3D screenshot time from ~24s to ~6s; avoid `--disable-gpu`. |
+| 122 | 2026-07-01 | [Dark Mode with Web Standards](digests/2026-07-01-dark-mode-with-web-standards.md) | engineering, design | ★★★★☆ | Default to the OS via `<meta name="color-scheme" content="light dark">`, override by changing the meta tag, use `light-dark()` — but `prefers-color-scheme` ignores your override, so avoid it with a toggle. |
+| 121 | 2026-07-01 | [An Animated Radial Gradient Mask Over Text in CSS](digests/2026-07-01-animated-radial-gradient-mask-over-text.md) | engineering, design | ★★☆☆☆ | Concentric rings over a heading using `mask` with a `repeating-radial-gradient` and an animated stripe-width variable; needs a perfectly round "o" and hand-tuned centre coordinates. |
+| 120 | 2026-07-01 | [Introducing the `<usermedia>` HTML Element](digests/2026-07-01-introducing-the-usermedia-html-element.md) | engineering, product | ★★★☆☆ | Chrome 151's declarative camera/mic element replaces script-triggered `getUserMedia()` prompts and lets users undo a block; Cisco saw re-grants jump from ~10% to 65%+. |
+| 119 | 2026-07-01 | [The Goldilocks Customizable Select Height](digests/2026-07-01-the-goldilocks-customizable-select-height.md) | engineering, design | ★★★☆☆ | Sizing the customizable `<select>` picker "just right" with anchor positioning and `calc-size()` — a useful minimum, a capped maximum, and a margin from the viewport edge. |
+
 ### 2026-06-30
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 118 | 2026-06-30 | [Moving Linear from styled-components to StyleX](digests/2026-06-30-moving-linear-from-styled-components-to-stylex.md) | engineering, ai, devex | ★★★★☆ | Linear's migration off runtime CSS-in-JS: a deterministic codemod plus narrowly scoped agent tasks and custom lint rules; 58% done and ~30% faster page renders so far. |
+| 117 | 2026-06-30 | [Blocking Install Scripts Is Not a Silver Bullet](digests/2026-06-30-blocking-install-scripts-is-not-a-silver-bullet.md) | engineering, devex | ★★★★☆ | npm v12 blocks install scripts and git/remote deps by default, but attackers will move payloads to load time — approve scripts deliberately and use the Node.js permission model and sandboxing. |
+| 116 | 2026-06-30 | [The Shifting Line Between CSS States and JavaScript Events](digests/2026-06-30-the-shifting-line-between-css-states-and-javascript-events.md) | engineering | ★★★☆☆ | Tour of pseudo-classes (`:hover`, `:focus-visible`, `:has()`, `:checked`…) that replace JS event listeners, plus the proposed CSS `event-trigger` syntax. |
+| 115 | 2026-06-30 | [Why Drizzle ORM Couldn't Publish on npm for a Month](digests/2026-06-30-why-drizzle-couldnt-publish-on-npm.md) | engineering, tooling | ★★★☆☆ | npm's per-package "packument" is capped at 100 MB; large manifests plus auto-published snapshots hit it — check your size with curl and don't publish every dev build. |
+| 114 | 2026-06-30 | [Iterating Faster with TypeScript 7](digests/2026-06-30-iterating-faster-with-typescript-7.md) | engineering, devex, tooling | ★★★★☆ | VS Code adopted the Go-based TypeScript 7 incrementally while it was still being built; type-checking went from 36s to 5s and watch builds from 80s to ~20s. |
 | 113 | 2026-06-30 | [What Is CSS Containment and How Can I Use It?](digests/2026-06-30-what-is-css-containment.md) | engineering, design | ★★★★☆ | The `contain` property tells the browser an element's layout/paint/size/style is independent so it can skip work; `content-visibility` skips off-screen sections — great for cards, tiles, long lists and widgets, risky for anything that overflows. |
 | 112 | 2026-06-30 | [Meet Your Users Where They Are with Obs.js](digests/2026-06-30-meet-your-users-where-they-are-with-obs-js.md) | engineering, product | ★★★☆☆ | Site speed depends on the user's connection, device and battery as much as on your site; Obs.js reads those browser signals so you can serve a lighter experience when conditions are poor. |
 | 111 | 2026-06-30 | [Performance-Optimized Video Embeds with Zero JavaScript](digests/2026-06-30-performance-optimized-video-embeds-with-zero-javascript.md) | engineering | ★★★☆☆ | Put the video iframe inside `<details>` with a thumbnail `<summary>`: it loads only on click, needs no JS, and works above the fold without hurting LCP or causing layout shift. |
