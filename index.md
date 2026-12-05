@@ -18,6 +18,21 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-28
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 279 | 2026-07-28 | [The Human-in-the-Loop Is Tired](digests/2026-07-28-the-human-in-the-loop-is-tired.md) | ai, engineering, leadership | ★★★☆☆ | Agentic coding is useful but draining; expertise and taste are what survive. |
+
+### 2026-07-27
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 278 | 2026-07-27 | [Being Linus Torvalds](digests/2026-07-27-being-linus-torvalds.md) | ai, engineering, leadership | ★★★★☆ | With AI agents we all become Linus: directing and reviewing instead of writing code. |
+| 277 | 2026-07-27 | [The New Rules of Context Engineering for Claude 5 Generation Models](digests/2026-07-27-new-rules-of-context-engineering-claude-5.md) | ai, devex, must-read | ★★★★★ | ⭐ Anthropic cut 80% of Claude Code's system prompt — simplify context and trust model judgement. |
+| 276 | 2026-07-27 | [A Concrete Definition of "Product Sense" (and How to Build It)](digests/2026-07-27-a-concrete-definition-of-product-sense.md) | product, design | ★★★★☆ | Product sense defined: predicting outcomes from patterns learned by closing the experimentation loop. |
+| 275 | 2026-07-27 | [The Era of Personal Software](digests/2026-07-27-the-era-of-personal-software.md) | ai, devex, tooling | ★★★☆☆ | AI makes it cheaper to build tools for an audience of one than to find existing ones. |
+
 ### 2026-07-24
 
 | # | Date | Title | Tags | Rating | Summary |
