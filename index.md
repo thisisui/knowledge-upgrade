@@ -5,8 +5,6 @@ title: Knowledge Digests
 
 A personal reading log. Each entry is a short summary of an article worth remembering — what it says, why it matters, and what to do differently as a result.
 
-<div id="tag-filters" style="margin-bottom:1rem"></div>
-
 ### 2026-07-03
 
 | # | Date | Title | Tags | Rating | Summary |
@@ -268,59 +266,3 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 138 | 2026-06-03 | [Introducing the HTML-in-Canvas API Origin Trial](digests/2026-06-03-html-in-canvas-api-origin-trial.md) | engineering | ★★★☆☆ | Experimental API to draw real, interactive, accessible DOM into canvas or WebGL/WebGPU textures — combining DOM features with GPU rendering. |
 | 137 | 2026-06-03 | [What's New in DevTools (Chrome 149)](digests/2026-06-03-new-in-devtools-149.md) | ai, tooling, devex | ★★★★☆ | DevTools MCP server/CLI for coding agents is stable, plus WebMCP debugging and "Modern Web Guidance" skills to steer agents toward Baseline-safe code. |
 | 136 | 2026-06-03 | [Accessible (I Think) Split-Cell Table Headers](digests/2026-06-03-accessible-split-cell-table-headers.md) | engineering, design | ★★☆☆☆ | Mark up a diagonal split header with two header rows (rowspan on column headers) for screen readers, and draw the diagonal with CSS. |
-
-<script>
-(function () {
-  const container = document.getElementById("tag-filters");
-  if (!container) return;
-
-  const tables = Array.from(document.querySelectorAll("table"));
-  const tagIndex = 3;
-
-  const allRows = tables.flatMap(t => Array.from(t.querySelectorAll("tbody tr")));
-
-  const allTags = new Set();
-  allRows.forEach(row => {
-    const cell = row.cells[tagIndex];
-    if (!cell) return;
-    cell.textContent.split(",").forEach(t => allTags.add(t.trim()));
-  });
-
-  function updateHeadings() {
-    tables.forEach(table => {
-      const rows = Array.from(table.querySelectorAll("tbody tr"));
-      const allHidden = rows.every(r => r.style.display === "none");
-      let el = table.previousElementSibling;
-      while (el && el.tagName !== "H3") el = el.previousElementSibling;
-      if (el) el.style.display = allHidden ? "none" : "";
-    });
-  }
-
-  let active = null;
-
-  const pills = Array.from(allTags).sort().map(tag => {
-    const btn = document.createElement("button");
-    btn.textContent = tag;
-    btn.style.cssText = "margin:0 4px 4px 0;padding:3px 10px;border:1px solid #aaa;border-radius:12px;background:#fff;cursor:pointer;font-size:0.85em";
-    btn.addEventListener("click", () => {
-      if (active === tag) {
-        active = null;
-        allRows.forEach(r => r.style.display = "");
-        pills.forEach(p => p.style.background = "#fff");
-      } else {
-        active = tag;
-        allRows.forEach(r => {
-          const cell = r.cells[tagIndex];
-          const tags = cell ? cell.textContent.split(",").map(t => t.trim()) : [];
-          r.style.display = tags.includes(tag) ? "" : "none";
-        });
-        pills.forEach(p => p.style.background = p === btn ? "#e8e8e8" : "#fff");
-      }
-      updateHeadings();
-    });
-    return btn;
-  });
-
-  pills.forEach(p => container.appendChild(p));
-})();
-</script>

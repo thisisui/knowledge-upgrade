@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{%- assign digests = site.pages | where_exp: "p", "p.path contains 'digests/'" -%}
+<div class="home">
+  <section class="hero">
+    <h1 class="hero__title">{{ page.title | default: site.title }}</h1>
+  </section>
+
+  <section id="controls" class="controls" aria-label="Filter digests" hidden></section>
+
+  <div class="digest-list">
+    {{ content }}
+  </div>
+
+  <p id="empty-state" class="empty-state" hidden>No digests match these filters.</p>
+</div>
+
+{%- comment -%}
+  Per-digest data the filters need but the index table doesn't hold.
+  "m" (must read) comes from front matter `must_read: true/false` if set,
+  otherwise from the "Read in full?" verdict, otherwise rating >= 4.
+{%- endcomment -%}
+<script type="application/json" id="digest-meta">{
+{%- for p in digests -%}
+  {%- assign r = p.rating | default: 0 -%}
+  {%- assign key = p.path | split: '/' | last | remove: '.md' -%}
+  {%- if p.must_read == true -%}{%- assign m = 'true' -%}
+  {%- elsif p.must_read == false -%}{%- assign m = 'false' -%}
+  {%- elsif p.content contains 'Read in full?' -%}
+    {%- if p.content contains 'Summary is enough' -%}{%- assign m = 'false' -%}{%- else -%}{%- assign m = 'true' -%}{%- endif -%}
+  {%- elsif r >= 4 -%}{%- assign m = 'true' -%}
+  {%- else -%}{%- assign m = 'false' -%}
+  {%- endif -%}
+  "{{ key }}":{"r":{{ r }},"m":{{ m }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+}</script>
+<script src="{{ '/assets/digests.js' | relative_url }}" defer></script>
