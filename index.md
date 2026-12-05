@@ -189,12 +189,30 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 172 | 2026-06-10 | [You Probably Shouldn't Be Annotating Focus Order](digests/2026-06-10-you-probably-shouldnt-be-annotating-focus-order.md) | design, engineering | ★★★☆☆ | Semantic HTML already gives a sensible focus order; annotate only when DOM order differs from reading order, and test with Tab for visible, logical focus instead. |
+| 171 | 2026-06-10 | [CSS Can Now Animate Between Pages](digests/2026-06-10-css-view-transitions-between-pages.md) | engineering, design | ★★★☆☆ | One `@view-transition { navigation: auto; }` rule gives multi-page sites app-like transitions with no JS; customise via `::view-transition-*` pseudo-elements; same-origin only. |
+| 170 | 2026-06-10 | [CSS Is Filling the Gaps with Rules](digests/2026-06-10-css-gap-rules-in-grid-and-flex.md) | engineering, design | ★★★☆☆ | `column-rule` now works in grid and flex, plus new `row-rule` and `rule` shorthand — draw lines in gaps without border or pseudo-element hacks. |
+| 169 | 2026-06-10 | [The Fundamentals and Dev Experience of CSS @function](digests/2026-06-10-the-fundamentals-of-css-function.md) | engineering | ★★★☆☆ | CSS custom functions encapsulate reusable calculations with private internal variables; for now they return a single value and ignore `@property` typing inside. |
+| 168 | 2026-06-10 | [Context-Aware Headings in HTML](digests/2026-06-10-context-aware-headings-in-html.md) | engineering, design | ★★★☆☆ | Experimental `headingoffset` lets components use `<h1>` and get the correct heading level from their container; offsets nest. |
+| 167 | 2026-06-10 | [How Building an HTML-First Site Doubled Our Users Overnight](digests/2026-06-10-how-building-an-html-first-site-doubled-our-users.md) | engineering, product | ★★★★☆ | A failed React app for a utility was replaced by an HTML-first Astro site that works without JS, on poor connections and never loses form data — users doubled overnight. |
+| 166 | 2026-06-10 | [The Four Design Jobs AI Created (So Far)](digests/2026-06-10-the-four-design-jobs-ai-created.md) | ai, design, leadership | ★★★★☆ | "AI design" splits into designing with AI, designing AI products, designing for AI agents, and designing the AI itself — each with different skills and success metrics. |
+| 165 | 2026-06-10 | [The Old Typography Is New Again](digests/2026-06-10-the-old-typography-is-new-again.md) | design, engineering | ★★★☆☆ | Metal type had a different design per size; variable fonts' optical-size axis brings that back, applied automatically in CSS for legibility at every scale. |
+| 164 | 2026-06-10 | [How I Validated Design Decisions Before Writing Production Code](digests/2026-06-10-how-i-validated-design-decisions-before-writing-production-code.md) | ai, design, product | ★★★★☆ | Slack's design director uses AI-built prototypes to try to break decisions with real data (e.g. 272M sessions, Monte Carlo sweeps) before any production code. |
 | 17 | 2026-06-10 | [How To Use Standard HTML Video & Audio Lazy-Loading on the Web Today](digests/2026-06-10-how-to-use-standard-html-video-and-audio-lazy-loading-on-the-web-today.md) | engineering, design | ★★★☆☆ | Add `loading="lazy"` to `<video>` and `<audio>` elements to defer loading until they're visible — but only for below-fold media. |
 
 ### 2026-06-09
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 163 | 2026-06-09 | [What Bun Can Tell Us About AI, Open Source and Anthropic](digests/2026-06-09-what-bun-can-tell-us-about-ai-and-open-source.md) | ai, engineering, business | ★★★☆☆ | Bun keeps growing fast after Anthropic's acquisition with mostly AI-written commits; foundations matter for neutrality and trust, not contribution volume. |
+| 162 | 2026-06-09 | [I Wish Deno Would Keep Doing What It Does Best](digests/2026-06-09-i-wish-deno-would-keep-doing-what-it-does-best.md) | engineering, tooling | ★★☆☆☆ | Deno's appeal was web standards and a zero-config all-in-one toolchain; chasing Node compatibility risks losing that edge. |
+| 161 | 2026-06-09 | [Modern Engineering Values](digests/2026-06-09-modern-engineering-values.md) | ai, engineering, devex | ★★★★★ | With agents writing most code, what matters is ownership, taste, strict guardrails and fast feedback loops, and putting all context in the repo — review becomes the bottleneck. |
+| 160 | 2026-06-09 | [AI Skills and Workflows for Designers (roundup)](digests/2026-06-09-ai-skills-for-designers-roundup.md) | ai, design, tooling | ★★★★☆ | Open collections of agent skills for design — research, critique, accessibility audits, design systems, product layers, UX writing — that make coding agents informed design partners. |
+| 159 | 2026-06-09 | [Claude Cowork for Designers](digests/2026-06-09-claude-cowork-for-designers.md) | ai, design, leadership | ★★★★☆ | Use Claude to build "thinking infrastructure" — systems capturing your decision logic so you and others can reuse your judgment — not just prototypes. |
+| 158 | 2026-06-09 | [Claude Code for Designers: A Practical Guide](digests/2026-06-09-claude-code-for-designers.md) | ai, design, tooling | ★★★★☆ | Claude Code removes the translation layer between design intent and working software; a step-by-step guide to shipping prototypes and tools as a designer. |
+| 157 | 2026-06-09 | [Loop Engineering](digests/2026-06-09-loop-engineering.md) | ai, devex, engineering | ★★★★★ | Replace yourself as the prompter: loops built from automations, worktrees, skills, connectors and checker sub-agents, plus on-disk memory — now native in Codex and Claude Code. |
+| 156 | 2026-06-09 | [Building a General-Purpose Accessibility Agent](digests/2026-06-09-building-a-general-purpose-accessibility-agent.md) | ai, engineering, devex | ★★★★☆ | GitHub's a11y agent: orchestrator plus reviewer and implementer sub-agents, fixed phases, skills and human escalation — 3,535 PRs reviewed, 68% resolved. |
+| 155 | 2026-06-09 | [Falling in Love with the Build](digests/2026-06-09-falling-in-love-with-the-build.md) | design, engineering | ★★★☆☆ | Building first and justifying later leads to keeping work you love but users don't need; write down why an interaction should exist before building it. |
 | 16 | 2026-06-09 | [Craft Is Untouchable](digests/2026-06-09-craft-is-untouchable.md) | ai, design, leadership | ★★★☆☆ | AI doesn't kill craft — it makes it easier to skip. The discipline of iteration and refinement is still what separates adequate from excellent work. |
 | 15 | 2026-06-09 | [Making Emojis and Icons Screen Reader Accessible](digests/2026-06-09-making-emojis-and-icons-accessible.md) | engineering, design | ★★★☆☆ | Three HTML patterns for emojis and icon-only buttons: aria-label, aria-hidden + sr-only span, or visible text label — each for different design constraints. |
 | 14 | 2026-06-09 | [AI Fatigue Is Real and Nobody Talks About It](digests/2026-06-09-ai-fatigue-is-real.md) | ai, engineering, devex | ★★★☆☆ | AI shifts your role to reviewing rather than creating — which is more draining. Practical rules: 3-attempt limit, 70% threshold, mornings AI-free. |
@@ -211,6 +229,45 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 | 3 | 2026-06-09 | [The Beginning of Programming as We'll Know It](digests/2026-06-09-the-beginning-of-programming-as-well-know-it.md) | ai, engineering, devex | ★★★☆☆ | AI generates code faster but not better — human judgment and review remain essential to ship quality software. |
 | 2 | 2026-06-09 | [Inside the Claude Code Source](digests/2026-06-09-inside-the-claude-code-source.md) | ai, engineering, tooling | ★★★★☆ | Technical breakdown of how Claude Code is built — the real value is in the infrastructure around the AI, not the AI model itself. |
 | 1 | 2026-06-09 | [Encoding Team Standards](digests/2026-06-09-encoding-team-standards.md) | ai, engineering, devex | ★★★☆☆ | Encode senior engineers' prompt instincts as versioned repo instruction files so AI output quality is consistent across the team. |
+
+### 2026-06-08
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 154 | 2026-06-08 | [When AI Builds Itself](digests/2026-06-08-when-ai-builds-itself.md) | ai, research | ★★★☆☆ | Anthropic on AI accelerating AI development: engineers ship 8× more code, autonomous task length doubles every ~4 months, and recursive self-improvement may come sooner than expected. |
+| 153 | 2026-06-08 | [Beyond the Prompt: Claude Code](digests/2026-06-08-beyond-the-prompt-claude-code.md) | ai, devex, tooling | ★★★★★ | Run Claude Code as a programmable agent: give it ways to verify its work, plan then review with a fresh session, turn mistakes into CLAUDE.md rules, and use the layered `.claude` config properly. |
+| 152 | 2026-06-08 | [A Sharp Tool Can Still Ruin the Cut](digests/2026-06-08-a-sharp-tool-can-still-ruin-the-cut.md) | ai, design | ★★★☆☆ | Using AI too early collapses uncertainty before ideas take shape; explore first, then bring AI in once your intent is clear. |
+| 151 | 2026-06-08 | [Fine-tuning an LLM to Write Docs Like It's 1995](digests/2026-06-08-fine-tuning-an-llm-to-write-docs-like-its-1995.md) | ai, research | ★★★☆☆ | A small local model fine-tuned on 37M words of old Microsoft manuals became a convincing style impersonator; rank and epochs affect hallucinations; fine-tuning teaches form, not judgment. |
+| 150 | 2026-06-08 | [How LLMs Actually Work](digests/2026-06-08-how-llms-actually-work.md) | ai, research | ★★★★☆ | Math-light walkthrough of transformers: tokens, embeddings, positions, attention, feed-forward layers, residual stream, and next-token generation. |
+| 149 | 2026-06-08 | [Tokenomics: Where Tokens Are Used in Agentic Software Engineering](digests/2026-06-08-tokenomics-where-tokens-are-used-in-agentic-software-engineering.md) | ai, research, engineering | ★★★★☆ | In multi-agent coding, code review loops take ~59% of tokens and input tokens ~54% — cost lies in verification and context passing, not first-draft generation. |
+
+### 2026-06-05
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 148 | 2026-06-05 | [Our CSS Isn't Opinionated Enough](digests/2026-06-05-our-css-isnt-opinionated-enough.md) | engineering, design | ★★★☆☆ | Class-only styling lets a `div` look like a button; anchor styles to elements and ARIA states so you can't get the look without accessible markup. |
+| 147 | 2026-06-05 | [The Parts of Your System You Never Wrote Down](digests/2026-06-05-the-parts-of-your-system-you-never-wrote-down.md) | ai, design, engineering | ★★★★☆ | Agents fill undocumented gaps in your design system with internet-average defaults, silently re-deciding things on every run — write down behaviour and the reasons behind it. |
+
+### 2026-06-04
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 146 | 2026-06-04 | [Building for Voice In, Visuals Out](digests/2026-06-04-building-for-voice-in-visuals-out.md) | ai, design, product | ★★★★☆ | Voice replies are latency-critical but visuals tolerate ~1s, so pair spoken input with live visual output instead of chat transcripts. |
+| 145 | 2026-06-04 | [The Speed of Prototyping in the Age of AI](digests/2026-06-04-the-speed-of-prototyping-in-the-age-of-ai.md) | ai, engineering, devex | ★★★☆☆ | Agents removed the scaffolding bottleneck, making throwaway prototypes routine — while staying cautious and keeping hands in the code. |
+| 144 | 2026-06-04 | [Designing How Designers Master AI](digests/2026-06-04-designing-how-designers-master-ai.md) | ai, design, leadership | ★★★★☆ | AI mastery is personal and never finished; peer show-and-tell of real workflows beats top-down training and gives people permission to experiment. |
+
+### 2026-06-03
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 143 | 2026-06-03 | [Tools the Vercel Product Design Team Actually Uses](digests/2026-06-03-tools-the-vercel-product-design-team-actually-uses.md) | ai, design, tooling | ★★★★☆ | A Claude review skill critiquing Codex's plans, parallel agent threads in Conductor for flow, and designing directly from production. |
+| 142 | 2026-06-03 | [Front-End's Missing Metric: The TBT Window](digests/2026-06-03-the-tbt-window.md) | engineering | ★★★★☆ | TBT only counts blocking between FCP and TTI; when that window moves (e.g. after an LCP preload), TBT can jump without new blocking — plot the window too. |
+| 141 | 2026-06-03 | [Why the accept Attribute Degrades File Upload UX](digests/2026-06-03-why-the-accept-attribute-degrades-file-upload-ux.md) | design, engineering | ★★★☆☆ | Greyed-out files confuse users and `accept` is easy to bypass; validate and show a clear error instead. |
+| 140 | 2026-06-03 | [Intentionally Blocking Rendering with JavaScript](digests/2026-06-03-intentionally-blocking-rendering-with-javascript.md) | engineering | ★★★☆☆ | When a component must look right on first paint, `<script blocking="render">` guarantees no flash, unlike a plain blocking script. |
+| 139 | 2026-06-03 | [Revealing Text With CSS letter-spacing](digests/2026-06-03-revealing-text-with-css-letter-spacing.md) | engineering, design | ★★☆☆☆ | Animate negative `letter-spacing` and transparent colour to normal for a pure-CSS text reveal; alignment sets the origin. |
+| 138 | 2026-06-03 | [Introducing the HTML-in-Canvas API Origin Trial](digests/2026-06-03-html-in-canvas-api-origin-trial.md) | engineering | ★★★☆☆ | Experimental API to draw real, interactive, accessible DOM into canvas or WebGL/WebGPU textures — combining DOM features with GPU rendering. |
+| 137 | 2026-06-03 | [What's New in DevTools (Chrome 149)](digests/2026-06-03-new-in-devtools-149.md) | ai, tooling, devex | ★★★★☆ | DevTools MCP server/CLI for coding agents is stable, plus WebMCP debugging and "Modern Web Guidance" skills to steer agents toward Baseline-safe code. |
+| 136 | 2026-06-03 | [Accessible (I Think) Split-Cell Table Headers](digests/2026-06-03-accessible-split-cell-table-headers.md) | engineering, design | ★★☆☆☆ | Mark up a diagonal split header with two header rows (rowspan on column headers) for screen readers, and draw the diagonal with CSS. |
 
 <script>
 (function () {
