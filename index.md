@@ -18,10 +18,27 @@ A personal reading log. Each entry is a short summary of an article worth rememb
 |---|------|-------|------|--------|---------|
 | 175 | 2026-12-03 | [Soil, Seeds and Weather](digests/2026-12-03-soil-seeds-and-weather.md) | ai, agents, engineering | ★★★★★ | Agent plumbing commoditizes; the moat is scoped memory with gated skill promotion, curated priors against model monoculture, and provenance-aware sensing. |
 
+### 2026-07-29
+
+| # | Date | Title | Tags | Rating | Summary |
+|---|------|-------|------|--------|---------|
+| 291 | 2026-07-29 | [SVG Filter Text Effects: Letterpress, Ink Gain and More](digests/2026-07-29-svg-filter-text-effects.md) | design, engineering | ★★☆☆☆ | Letterpress, ink gain, misregistration and neon text effects with SVG filters. |
+| 290 | 2026-07-29 | [To Infinity and Beyond, in CSS](digests/2026-07-29-css-infinity-use-cases.md) | engineering, design | ★★☆☆☆ | Practical (and hacky) uses for calc(infinity) in CSS. |
+| 289 | 2026-07-29 | [When and What Should You Actually Log?](digests/2026-07-29-when-and-what-should-you-log.md) | engineering, devex | ★★★☆☆ | Log decisions, steps and audit events in structured, trace-linked form — skip noise and PII. |
+| 288 | 2026-07-29 | [The Core Web Vitals Thresholds You Trust Might Be Wrong for Your Site](digests/2026-07-29-core-web-vitals-thresholds-might-be-wrong.md) | engineering, business, research | ★★★☆☆ | Real-user data shows optimal LCP varies by site; set goals from your own RUM data. |
+| 287 | 2026-07-29 | [Measuring Component Performance with the Container Timing API](digests/2026-07-29-container-timing-api.md) | engineering | ★★★☆☆ | Container Timing API reports when a component's region paints — but not when it's 'done'. |
+| 286 | 2026-07-29 | [A Practical Guide to Reducing Token Spend](digests/2026-07-29-practical-guide-to-reducing-token-spend.md) | ai, engineering, devex | ★★★★☆ | Moving workflow logic out of skills into code cut tokens 8x and runtime 2x. |
+| 285 | 2026-07-29 | [How to Design URLs: Routing, Query Parameters, and Fragments](digests/2026-07-29-how-to-design-urls.md) | engineering, design | ★★★☆☆ | Paths vs query params vs fragments, URL API, state sync, security and SEO — with a checklist. |
+| 284 | 2026-07-29 | [Evaluating Agents Beyond the First Prompt](digests/2026-07-29-evaluating-agents-beyond-the-first-prompt.md) | ai, research, engineering, must-read | ★★★★★ | ⭐ Multi-turn evals show agents degrade on their own past work — regressions are the bottleneck. |
+| 283 | 2026-07-29 | [Information Architecture Is the Foundation AI Is Starving For](digests/2026-07-29-information-architecture-foundation-ai-starving-for.md) | ai, design, product | ★★★★☆ | Hallucinations and bad retrieval often trace to unfunded information architecture. |
+
 ### 2026-07-28
 
 | # | Date | Title | Tags | Rating | Summary |
 |---|------|-------|------|--------|---------|
+| 282 | 2026-07-28 | [How Medium Built Its New Table of Contents Feature](digests/2026-07-28-medium-table-of-contents-feature.md) | engineering, product | ★★☆☆☆ | Medium's ToC is generated at render time from headings, with a scroll indicator on desktop. |
+| 281 | 2026-07-28 | [My Agentic Coding Setup, July 2026](digests/2026-07-28-domenic-denicola-agentic-coding-setup.md) | ai, devex, tooling, must-read | ★★★★★ | ⭐ Agents in an isolated VM over Tailscale, one worktree and port each, synced AGENTS.md and skills. |
+| 280 | 2026-07-28 | [Rust Is Eating JavaScript (Still, in 2026)](digests/2026-07-28-rust-is-eating-javascript.md) | engineering, tooling | ★★★☆☆ | Nearly every JS build tool now has a Rust alternative; strict compilers also suit agents. |
 | 279 | 2026-07-28 | [The Human-in-the-Loop Is Tired](digests/2026-07-28-the-human-in-the-loop-is-tired.md) | ai, engineering, leadership | ★★★☆☆ | Agentic coding is useful but draining; expertise and taste are what survive. |
 
 ### 2026-07-27
